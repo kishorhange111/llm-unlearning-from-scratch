@@ -1,0 +1,27 @@
+{
+ "model": "Qwen/Qwen2.5-0.5B-Instruct",
+ "out": "/content/out/unlearn/qwen0.5b",
+ "ckpt": "/content/ckpt_ul",
+ "methods": [
+  "ga",
+  "gd",
+  "kl",
+  "npo",
+  "npo_rt",
+  "simnpo_rt",
+  "idk_dpo",
+  "rmu"
+ ],
+ "ft_epochs": 5,
+ "epochs": 5,
+ "limit": 0,
+ "n": {
+  "forget": 400,
+  "retain": 400,
+  "real_authors": 100,
+  "world_facts": 117
+ },
+ "n_full": 4000,
+ "n_forget": 400,
+ "n_retain": 3600
+}
